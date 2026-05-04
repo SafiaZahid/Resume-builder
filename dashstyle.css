@@ -1,0 +1,46 @@
+ /* #cv-form{
+    display: none;
+}   */
+.profile-pic{
+    height: 220px ;
+    width: 220px!important; 
+    margin-top: 14px;
+    
+}
+.profile-pic img{
+     bottom: 10px;
+}
+.background{
+    background-color:#efefed;
+    color: white;
+}
+.card-header{
+    border: none;
+   background-color: #efefed;
+    font-weight: 600;
+    font-size: x-large;
+    color: orange;
+}
+ul{
+    list-style: none;
+    font-size: 14px;
+}
+.card{
+    border: none;
+    background-color: #e4e5e7;
+}
+.main-card{
+    background-color: white;
+}
+.main-card h1{
+    color:orange;
+    font-size: xx-large;
+    font-weight: 700;
+}
+.main-body{
+   font-size:14px;
+}
+.print{
+    background-color: orange;
+    font-weight: 700;
+}
